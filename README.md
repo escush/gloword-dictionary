@@ -1,0 +1,1 @@
+# gloword-dictionary
