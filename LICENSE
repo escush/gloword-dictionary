@@ -1,0 +1,29 @@
+gloword-dictionary — licences
+
+1. dict-basic-v1.sqlite.gz (basic pack)
+   Licensed under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+   https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+   It is an adaptation of:
+   - 한국어기초사전 (Basic Korean Dictionary) © 국립국어원 (National Institute of Korean Language),
+     CC BY-SA 2.0 KR — https://creativecommons.org/licenses/by-sa/2.0/kr/
+     (adaptations may be licensed under a later version of the licence: CC BY-SA 4.0)
+   - Open English WordNet (2025 edition), © Open English WordNet contributors, CC BY 4.0
+     https://creativecommons.org/licenses/by/4.0/
+   - Wiktionary (Korean entries, as extracted by kaikki.org), © Wiktionary contributors, CC BY-SA 4.0
+
+2. dict-ext-v1.sqlite.gz (extended pack)
+   Licensed under Creative Commons Attribution-ShareAlike 2.0 Korea (CC BY-SA 2.0 KR)
+   https://creativecommons.org/licenses/by-sa/2.0/kr/legalcode
+
+   It is an adaptation of:
+   - 우리말샘 (Urimalsaem) © 국립국어원 (National Institute of Korean Language), CC BY-SA 2.0 KR
+
+3. manifest.json and the documentation in this repository
+   CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Changes made to the sources are listed in README.md ("원본에서 바꾼 점").
+
+These packs are not produced, reviewed or endorsed by the National Institute of Korean Language,
+the Open English WordNet project, Wiktionary or kaikki.org. They are provided as is, without
+warranty of any kind.
